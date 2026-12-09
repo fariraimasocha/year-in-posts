@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g transform="rotate(-7 32 32)">
+    <rect x="11" y="13" width="44" height="44" rx="11" fill="#12120f"/>
+    <rect x="8" y="8" width="44" height="44" rx="11" fill="#dfff5e" stroke="#12120f" stroke-width="2.5"/>
+    <text x="30" y="42" text-anchor="middle" font-family="Unbounded, 'Arial Black', sans-serif" font-size="28" font-weight="800" fill="#12120f">Y</text>
+  </g>
+</svg>
